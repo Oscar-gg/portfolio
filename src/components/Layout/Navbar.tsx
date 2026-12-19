@@ -106,9 +106,9 @@ export const Navbar = ({
   return (
     <nav
       ref={barRef}
-      className="fixed start-0 top-0 z-20 w-full bg-primary dark:border-gray-600 dark:bg-gray-900 border-b-[1px] border-gray-500"
+      className="fixed inset-s-0 top-0 z-20 w-full bg-primary dark:border-gray-600 dark:bg-gray-900 border-b border-gray-500"
     >
-      <div className="flex max-w-screen-xl flex-wrap items-center justify-between p-4">
+      <div className="flex max-w-(--breakpoint-xl) flex-wrap items-center justify-between p-4">
         <a
           {...(redirect
             ? { href: env.NEXT_PUBLIC_PROJECT_URL }
@@ -123,7 +123,7 @@ export const Navbar = ({
         <button
           data-collapse-toggle="navbar-sticky"
           type="button"
-          className="inline-flex h-10 w-10 items-center justify-center rounded-lg p-2 text-sm text-gray-500 duration-500 ease-out hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600 md:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-lg p-2 text-sm text-gray-500 duration-500 ease-out hover:bg-gray-100 focus:outline-hidden focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600 md:hidden"
           aria-controls="navbar-sticky"
           aria-expanded="false"
           onClick={handleOpenMenu}

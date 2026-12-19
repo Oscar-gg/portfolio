@@ -27,7 +27,7 @@ export default function BlogIndexPage({ posts }: { posts: BlogListItem[] }) {
         description="Technical writing on software engineering, projects, and things I'm learning."
         path="/blog"
       />
-      <div className="mx-auto mb-16 mt-12 flex max-w-screen-xl flex-col px-10 lg:w-[80%]">
+      <div className="mx-auto mb-16 mt-12 flex max-w-(--breakpoint-xl) flex-col px-10 lg:w-[80%]">
         <div className="mb-8 flex items-center justify-between">
           <h1 className="text-4xl font-bold text-secondary">Blog</h1>
           {isAdmin && (

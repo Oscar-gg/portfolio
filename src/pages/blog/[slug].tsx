@@ -57,7 +57,7 @@ export default function BlogPostPage({ post }: { post: PostProps }) {
       />
       <ViewCounter slug={post.slug} />
 
-      <article className="mx-auto mb-16 mt-12 flex max-w-screen-xl flex-col px-10 lg:w-[80%]">
+      <article className="mx-auto mb-16 mt-12 flex max-w-(--breakpoint-xl) flex-col px-10 lg:w-[80%]">
         {post.coverImage && (
           // eslint-disable-next-line @next/next/no-img-element
           <img

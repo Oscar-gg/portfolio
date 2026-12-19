@@ -77,8 +77,8 @@ export const BlogLayout = ({ children }: { children: ReactNode }) => {
         />
       </Head>
 
-      <nav className="fixed start-0 top-0 z-20 w-full border-b-[1px] border-gray-500 bg-primary">
-        <div className="mx-auto flex max-w-screen-xl items-center justify-between p-4">
+      <nav className="fixed inset-s-0 top-0 z-20 w-full border-b border-gray-500 bg-primary">
+        <div className="mx-auto flex max-w-(--breakpoint-xl) items-center justify-between p-4">
           <Link
             href="/blog"
             className="flex items-center space-x-3 rtl:space-x-reverse"

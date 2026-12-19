@@ -14,7 +14,7 @@ export const MediaLibrary = ({
   enabled?: boolean;
   onSelect?: (url: string) => void;
 }) => {
-  const utils = api.useContext();
+  const utils = api.useUtils();
   const { data: images, isLoading } = api.media.list.useQuery(undefined, {
     enabled,
   });
@@ -131,7 +131,7 @@ export const MediaLibrary = ({
                     type="button"
                     size="sm"
                     className="h-7 flex-1 text-xs"
-                    disabled={rename.isLoading}
+                    disabled={rename.isPending}
                     onClick={() => submitRename(image.name)}
                   >
                     Save
@@ -190,7 +190,7 @@ export const MediaLibrary = ({
                     variant="destructive"
                     size="sm"
                     className="h-7 text-xs"
-                    disabled={remove.isLoading}
+                    disabled={remove.isPending}
                     onClick={() => handleDelete(image.name)}
                   >
                     Delete

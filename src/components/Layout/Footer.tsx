@@ -21,7 +21,7 @@ export const Footer = ({ routes }: { routes: Route[] }) => {
   };
 
   return (
-    <div className="start-0 top-0 flex w-full flex-col flex-wrap items-center justify-between gap-3 bg-primary p-6 align-middle text-white">
+    <div className="inset-s-0 top-0 flex w-full flex-col flex-wrap items-center justify-between gap-3 bg-primary p-6 align-middle text-white">
       <ul className="mt-4 flex flex-row flex-wrap rounded-lg p-4 font-medium rtl:space-x-reverse md:mt-0  md:space-x-8 md:border-0  md:p-0 ">
         {routes.map((route) => (
           <li key={route.path}>
