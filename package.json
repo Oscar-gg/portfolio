@@ -17,12 +17,12 @@
     "@octokit/graphql": "^7.0.2",
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
-    "@radix-ui/react-accordion": "^1.1.2",
-    "@radix-ui/react-dialog": "^1.0.5",
-    "@radix-ui/react-slot": "^1.0.2",
+    "@radix-ui/react-accordion": "^1.3.6",
+    "@radix-ui/react-dialog": "^1.3.6",
+    "@radix-ui/react-slot": "^1.5.4",
     "@radix-ui/react-tooltip": "^1.2.16",
     "@supabase/supabase-js": "^2.110.2",
-    "@t3-oss/env-nextjs": "^0.7.1",
+    "@t3-oss/env-nextjs": "^0.13.11",
     "@tailwindcss/typography": "^0.5.20",
     "@tanstack/react-query": "^5.108.9",
     "@trpc/client": "^11.37.2",
@@ -31,14 +31,14 @@
     "@trpc/server": "^11.37.2",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.0.0",
-    "embla-carousel-react": "^8.0.0-rc17",
+    "embla-carousel-react": "^8.6.0",
     "framer-motion": "^13.1.1",
     "lucide-react": "^1.31.0",
     "next": "^16.3.4",
     "next-auth": "^4.24.5",
     "octokit": "^3.1.2",
-    "react": "18.2.0",
-    "react-dom": "18.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-icons": "^4.12.0",
     "react-markdown": "^10.1.0",
     "react-select": "^5.10.2",
@@ -46,14 +46,14 @@
     "superjson": "^2.2.1",
     "tailwind-merge": "^3.7.3",
     "tailwindcss-animate": "^1.0.7",
-    "zod": "^3.22.4"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@next/eslint-plugin-next": "^16.5.3",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/node": "^24.19.5",
-    "@types/react": "^18.2.37",
-    "@types/react-dom": "^18.2.15",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "dotenv": "^18.0.10",
     "eslint": "^10.17.0",
     "postcss": "^8.4.31",
@@ -67,5 +67,13 @@
   "ct3aMetadata": {
     "initVersion": "7.24.2"
   },
-  "packageManager": "npm@9.3.1"
+  "packageManager": "npm@9.3.1",
+  "overrides": {
+    "@prisma/config": {
+      "effect": "^3.22.1"
+    },
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "^6.1.5"
+    }
+  }
 }

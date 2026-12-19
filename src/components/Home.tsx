@@ -1,11 +1,11 @@
-import { type MutableRefObject, type RefObject, useRef } from "react";
+import { type RefObject, useRef } from "react";
 import Link from "next/link";
 import { ContactList } from "./List/contactList";
 
 const handleMouseEnter = (
   key: string,
-  refs: RefObject<Record<string, RefObject<HTMLSpanElement>>>,
-  prev: MutableRefObject<string>,
+  refs: RefObject<Record<string, RefObject<HTMLSpanElement | null>>>,
+  prev: RefObject<string>,
 ) => {
   if (key !== prev.current) {
     prev.current = key;
@@ -23,7 +23,7 @@ const handleMouseEnter = (
 };
 
 export const Home = () => {
-  const letterRefs = useRef<Record<string, RefObject<HTMLSpanElement>>>({});
+  const letterRefs = useRef<Record<string, RefObject<HTMLSpanElement | null>>>({});
   const pastLetter = useRef<string>("");
 
   return (
