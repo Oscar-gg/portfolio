@@ -1,4 +1,5 @@
 import { api } from "~/utils/api";
+import { formatLongDate } from "~/utils/date";
 
 export interface Route {
   name: string;
@@ -52,7 +53,7 @@ export const Footer = ({ routes }: { routes: Route[] }) => {
 
         {(lastUpdate ?? isLoading) && (
           <p>
-            Last Update: {isLoading ? "Loading..." : lastUpdate?.toLocaleString(undefined, {year: 'numeric', month: 'long', day: 'numeric'})}
+            Last Update: {isLoading ? "Loading..." : lastUpdate && formatLongDate(lastUpdate)}
           </p>
         )}
       </div>

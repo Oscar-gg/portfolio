@@ -41,6 +41,11 @@
       "title": "Bash",
       "description": "1 year",
       "image": "/About/Bash.png"
+    },
+    {
+      "title": "Go",
+      "description": "1 year",
+      "image": "/About/Go.png"
     }
   ],
   "education": {

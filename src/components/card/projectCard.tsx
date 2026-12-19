@@ -16,6 +16,7 @@ import { useState } from "react";
 import { MdExpandMore } from "react-icons/md";
 import { MdExpandLess } from "react-icons/md";
 import { api } from "~/utils/api";
+import { formatShortDate } from "~/utils/date";
 
 export interface ImageInfo {
   path: string;
@@ -39,12 +40,6 @@ export interface ProjectInfo {
   className?: string;
   github_repo?: string;
 }
-
-const dateOptions = {
-  year: "2-digit",
-  month: "numeric",
-  day: "numeric",
-} as const;
 
 export const ProjectCard = ({
   projectInfo,
@@ -121,8 +116,8 @@ export const ProjectCard = ({
         </div>
 
         <p className="ml-auto mr-4 whitespace-nowrap text-right text-palette-blue">
-          {dateStart.toLocaleDateString(undefined, dateOptions)} -{" "}
-          {dateEnd.toLocaleDateString(undefined, dateOptions)}
+          {formatShortDate(dateStart)} -{" "}
+          {formatShortDate(dateEnd)}
         </p>
 
         {(links.length > 0 ||

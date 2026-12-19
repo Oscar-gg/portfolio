@@ -48,7 +48,11 @@ export const env = createEnv({
    */
   client: {
     // NEXT_PUBLIC_CLIENTVAR: z.string(),
-    NEXT_PUBLIC_PROJECT_URL: z.string(),
+    // Paths are appended to this, so drop any trailing slash.
+    NEXT_PUBLIC_PROJECT_URL: z
+      .string()
+      .url()
+      .transform((url) => url.replace(/\/+$/, "")),
   },
 
   /**

@@ -1,9 +1,9 @@
 {
   "experience": [
     {
-      "title": "Uber - M3 Metrics",
-      "date": "Sep 2025 - Jan 2026",
-      "position": "Software Engineering Intern",
+      "title": "Uber - EngSec AI",
+      "date": "Oct 2026 - Present",
+      "position": "Software Engineer I",
       "images": [
         {
           "path": "/Experience/Uber.jpeg",
@@ -12,105 +12,12 @@
       ],
       "links": [],
       "description": [
-        "Software engineering intern on the M3 Metrics team (Platform Engineering).",
-        "Implemented a high-cardinality detection mechanism in the Go-based M3 distributed query system using Thrift, enabling automated backoff for expensive queries across company-wide production metrics workloads.",
-        "Designed and built a production cost accounting framework for M3 queries with primary and secondary attribution, increasing query cost coverage from 75% to 93% across company-wide metrics workloads."
-      ]
-    },
-    {
-      "title": "Uber - UberSTAR",
-      "date": "Jun 2024 - Sep 2024",
-      "position": "Software Engineering Intern",
-      "images": [
-        {
-          "path": "/Experience/Uber.jpeg",
-          "description": "Uber Logo"
-        },
-        {
-          "path": "/Experience/uber/entrance.jpg",
-          "description": "Entrance of San Francisco's Uber office"
-        },
-        {
-          "path": "/Experience/uber/Mingjie.png",
-          "description": "Picture with my Mentor, Mingjie Wang."
-        },
-        {
-          "path": "/Experience/uber/Sam.png",
-          "description": "Picture with mentor Sam Huang."
-        },
-        {
-          "path": "/Experience/uber/Weiqiang.png",
-          "description": "Picture with mentor, Weiqiang Wang."
-        },
-        {
-          "path": "/Experience/uber/Team.jpg",
-          "description": "Picture with my team."
-        }
-      ],
-      "links": [
-        {
-          "path": "https://www.linkedin.com/posts/oscar-arreola04_i-am-very-excited-to-share-that-i-will-be-activity-7196636266900193281-fGOL?utm_source=share&utm_medium=member_desktop",
-          "description": "Linked in post"
-        },
-        {
-          "path": "https://www.linkedin.com/posts/homayoun-lotfi-8424a841_uberon-activity-7240515926880575488-bbFs?utm_source=share&utm_medium=member_desktop",
-          "description": "Linked in post (mentor)"
-        }
-      ],
-      "description": [
-        "Software engineering intern at the Biztech team (Platform Engineering).",
-        "Developed a GenAI Application Evaluation framework for internal tools using Michelangelo, Langchain, gRPC, Java, and internal tooling.",
-        "Implemented robust methodology by analyzing over 7 papers in the field. Benchmarked individual module performance using field-related datasets.",
-        "Refactored framework module, reducing Hive query latency by 70%.",
-        "Implemented CLI tools for module testing, benchmarking, dataset generation, and result visualization."
-      ]
-    },
-    {
-      "title": "On Campus Intern",
-      "date": "Feb 2024 - Aug 2025",
-      "position": "Software Engineering Intern — ITESM",
-      "images": [
-        {
-          "path": "/Experience/Tec.jpg",
-          "description": "Tec Logo"
-        }
-      ],
-      "links": [],
-      "description": [
-        "Developed a crowd-counting project to optimize public space usage by analyzing the use of ITESM's Central Park.",
-        "Implemented person re-identification (ReID) using clustering, torchreid, YOLO, and Docker environments.",
-        "Developed a video upload dashboard using Next.js, integrated with S3, and deployed via AWS Amplify."
-      ]
-    },
-    {
-      "title": "Dataexpress",
-      "date": "Dec 2023 - Feb 2024",
-      "position": "Software Developer",
-      "images": [
-        {
-          "path": "/Experience/Dataexpress.png",
-          "description": "Dataexpress Logo"
-        },
-        {
-          "path": "/Experience/DataexpressLanding.png",
-          "description": "Dataexpress' landing page"
-        }
-      ],
-      "links": [
-        {
-          "path": "https://www.linkedin.com/company/data-express/",
-          "description": "Dataexpress Linked in"
-        }
-      ],
-      "description": [
-        "Developed the frontend and backend of a No-Code Data Pipeline ELT Platform using Next.js, Node.js, and Python.",
-        "Created a destination connector for Google Cloud Storage, including validation, IAM permission testing, and feature documentation.",
-        "Built source connectors for Facebook Ads and Facebook Pages using the Marketing API."
+        "Software engineer on the EngSec AI team, working on AI guardrails."
       ]
     },
     {
       "title": "RoBorregos",
-      "date": "Oct 2022 - Present",
+      "date": "Oct 2022 - Jun 2026",
       "position": "Software Developer",
       "images": [
         {
@@ -152,6 +59,140 @@
       ]
     },
     {
+      "title": "Uber - M3 Metrics",
+      "date": "Sep 2025 - Jan 2026",
+      "position": "Software Engineering Intern",
+      "images": [
+        {
+          "path": "/Experience/Uber.jpeg",
+          "description": "Uber Logo"
+        }
+      ],
+      "links": [],
+      "description": [
+        "Software engineering intern on the M3 Metrics team (Platform Engineering).",
+        "Implemented a high-cardinality detection mechanism in the Go-based M3 distributed query system using Thrift, enabling automated backoff for expensive queries across company-wide production metrics workloads.",
+        "Designed and built a production cost accounting framework for M3 queries with primary and secondary attribution, increasing query cost coverage from 75% to 93% across company-wide metrics workloads."
+      ]
+    },
+    {
+      "title": "On Campus Intern",
+      "date": "Feb 2024 - Aug 2025",
+      "position": "Software Engineering Intern — ITESM",
+      "images": [
+        {
+          "path": "/Experience/Tec.jpg",
+          "description": "Tec Logo"
+        }
+      ],
+      "links": [],
+      "description": [
+        "Developed a crowd-counting project to optimize public space usage by analyzing the use of ITESM's Central Park.",
+        "Implemented person re-identification (ReID) using clustering, torchreid, YOLO, and Docker environments.",
+        "Developed a video upload dashboard using Next.js, integrated with S3, and deployed via AWS Amplify."
+      ]
+    },
+    {
+      "title": "Uber - UberSTAR",
+      "date": "Jun 2024 - Sep 2024",
+      "position": "Software Engineering Intern",
+      "images": [
+        {
+          "path": "/Experience/Uber.jpeg",
+          "description": "Uber Logo"
+        },
+        {
+          "path": "/Experience/uber/entrance.jpg",
+          "description": "Entrance of San Francisco's Uber office"
+        },
+        {
+          "path": "/Experience/uber/Mingjie.jpg",
+          "description": "Picture with my Mentor, Mingjie Wang."
+        },
+        {
+          "path": "/Experience/uber/Sam.jpg",
+          "description": "Picture with mentor Sam Huang."
+        },
+        {
+          "path": "/Experience/uber/Weiqiang.jpg",
+          "description": "Picture with mentor, Weiqiang Wang."
+        },
+        {
+          "path": "/Experience/uber/Team.jpg",
+          "description": "Picture with my team."
+        }
+      ],
+      "links": [
+        {
+          "path": "https://www.linkedin.com/posts/oscar-arreola04_i-am-very-excited-to-share-that-i-will-be-activity-7196636266900193281-fGOL?utm_source=share&utm_medium=member_desktop",
+          "description": "Linked in post"
+        },
+        {
+          "path": "https://www.linkedin.com/posts/homayoun-lotfi-8424a841_uberon-activity-7240515926880575488-bbFs?utm_source=share&utm_medium=member_desktop",
+          "description": "Linked in post (mentor)"
+        }
+      ],
+      "description": [
+        "Software engineering intern at the Biztech team (Platform Engineering).",
+        "Developed a GenAI Application Evaluation framework for internal tools using Michelangelo, Langchain, gRPC, Java, and internal tooling.",
+        "Implemented robust methodology by analyzing over 7 papers in the field. Benchmarked individual module performance using field-related datasets.",
+        "Refactored framework module, reducing Hive query latency by 70%.",
+        "Implemented CLI tools for module testing, benchmarking, dataset generation, and result visualization."
+      ]
+    },
+    {
+      "title": "Dataexpress",
+      "date": "Dec 2023 - Feb 2024",
+      "position": "Software Developer",
+      "images": [
+        {
+          "path": "/Experience/Dataexpress.png",
+          "description": "Dataexpress Logo"
+        },
+        {
+          "path": "/Experience/DataexpressLanding.png",
+          "description": "Dataexpress' landing page"
+        }
+      ],
+      "links": [
+        {
+          "path": "https://www.linkedin.com/company/data-express/",
+          "description": "Dataexpress Linked in"
+        }
+      ],
+      "description": [
+        "Developed the frontend and backend of a No-Code Data Pipeline ELT Platform using Next.js, Node.js, and Python.",
+        "Created a destination connector for Google Cloud Storage, including validation, IAM permission testing, and feature documentation.",
+        "Built source connectors for Facebook Ads and Facebook Pages using the Marketing API."
+      ]
+    },
+    {
+      "title": "MAE (Academic mentor of excellence)",
+      "date": "Feb 2023 - Dec 2023",
+      "position": "Tutor & Software Developer",
+      "images": [
+        {
+          "path": "/Experience/MAE.png",
+          "description": "MAE's logo"
+        },
+        {
+          "path": "/Experience/MAE2.png",
+          "description": "Related instagram post from MAEs"
+        }
+      ],
+      "links": [
+        {
+          "path": "https://www.instagram.com/maestec/",
+          "description": "MAE instagram"
+        }
+      ],
+      "description": [
+        "MAE is an organization that provides academic support to college students in a variety of subjects.",
+        "Provided academic mentoring to students in mathematics, computer science, and physics courses.",
+        "Aided in the MAE webpage redesign to enhance user experience and streamline scheduling for students."
+      ]
+    },
+    {
       "title": "Virtual Learning Center",
       "date": "Summer 2023",
       "position": "Software Developer",
@@ -188,32 +229,6 @@
         "Built a course on the American healthcare system, designed to help immigrants leverage the existing programs and resources available to them.",
         "Designed and implemented over 60 responsive pages of content, and 4 activities using Bootstrap and JavaScript.",
         "Implemented utility scripts to automate common tasks (i.e, compress images and eliminate dependencies efficiently). Shared the scripts to other programmers creating courses for the organization, to streamline production."
-      ]
-    },
-    {
-      "title": "MAE (Academic mentor of excellence)",
-      "date": "Feb 2023 - Present",
-      "position": "Tutor & Software Developer",
-      "images": [
-        {
-          "path": "/Experience/MAE.png",
-          "description": "MAE's logo"
-        },
-        {
-          "path": "/Experience/MAE2.png",
-          "description": "Related instagram post from MAEs"
-        }
-      ],
-      "links": [
-        {
-          "path": "https://www.instagram.com/maestec/",
-          "description": "MAE instagram"
-        }
-      ],
-      "description": [
-        "MAE is an organization that provides academic support to college students in a variety of subjects.",
-        "Providing academic mentoring to students in mathematics, computer science, and physics courses.",
-        "Aided in the MAE webpage redesign to enhance user experience and streamline scheduling for students."
       ]
     }
   ]
