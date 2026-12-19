@@ -16,6 +16,49 @@
       ]
     },
     {
+      "title": "RoBorregos",
+      "date": "Oct 2022 - Jun 2026",
+      "position": "Software Developer",
+      "images": [
+        {
+          "path": "/Roborregos.png",
+          "description": "Roborregos's logo."
+        },
+        {
+          "path": "/Experience/MazeRobot.png",
+          "description": "RescueMaze robot (2023)"
+        },
+        {
+          "path": "/Experience/Maze.jpg",
+          "description": "On our trip to compete at RescueMaze in Xalapa."
+        },
+        {
+          "path": "/Experience/RescueMaze.png",
+          "description": "RescueMaze regional competition."
+        }
+      ],
+      "links": [
+        {
+          "path": "https://github.com/RoBorregos",
+          "description": "Roborregos' github"
+        },
+        {
+          "path": "https://docs.rbrgs.com/",
+          "description": "Roborregos' docs"
+        },
+        {
+          "path": "https://roborregos.com/",
+          "description": "Roborregos' website"
+        }
+      ],
+      "description": [
+        "Representative Robotics Team from Tecnológico de Monterrey, Campus Monterrey.",
+        "Participated in national robotics competitions (Robocup Maze, Robocup@Home), representing ITESM.",
+        "Integrated locally run STT (Whisper) and VAD (Silero VAD) ML models into a speech-to-text pipeline (ROS, Python) for an xArm 6 robot, enabling voice command execution on a Jetson Xavier.",
+        "Led Human-Robot Interaction (HRI) development for RoboCup@Home and mentored the RCJ Maze team."
+      ]
+    },
+    {
       "title": "Uber - M3 Metrics",
       "date": "Sep 2025 - Jan 2026",
       "position": "Software Engineering Intern",
@@ -30,6 +73,23 @@
         "Software engineering intern on the M3 Metrics team (Platform Engineering).",
         "Implemented a high-cardinality detection mechanism in the Go-based M3 distributed query system using Thrift, enabling automated backoff for expensive queries across company-wide production metrics workloads.",
         "Designed and built a production cost accounting framework for M3 queries with primary and secondary attribution, increasing query cost coverage from 75% to 93% across company-wide metrics workloads."
+      ]
+    },
+    {
+      "title": "On Campus Intern",
+      "date": "Feb 2024 - Aug 2025",
+      "position": "Software Engineering Intern — ITESM",
+      "images": [
+        {
+          "path": "/Experience/Tec.jpg",
+          "description": "Tec Logo"
+        }
+      ],
+      "links": [],
+      "description": [
+        "Developed a crowd-counting project to optimize public space usage by analyzing the use of ITESM's Central Park.",
+        "Implemented person re-identification (ReID) using clustering, torchreid, YOLO, and Docker environments.",
+        "Developed a video upload dashboard using Next.js, integrated with S3, and deployed via AWS Amplify."
       ]
     },
     {
@@ -81,23 +141,6 @@
       ]
     },
     {
-      "title": "On Campus Intern",
-      "date": "Feb 2024 - Aug 2025",
-      "position": "Software Engineering Intern — ITESM",
-      "images": [
-        {
-          "path": "/Experience/Tec.jpg",
-          "description": "Tec Logo"
-        }
-      ],
-      "links": [],
-      "description": [
-        "Developed a crowd-counting project to optimize public space usage by analyzing the use of ITESM's Central Park.",
-        "Implemented person re-identification (ReID) using clustering, torchreid, YOLO, and Docker environments.",
-        "Developed a video upload dashboard using Next.js, integrated with S3, and deployed via AWS Amplify."
-      ]
-    },
-    {
       "title": "Dataexpress",
       "date": "Dec 2023 - Feb 2024",
       "position": "Software Developer",
@@ -124,46 +167,29 @@
       ]
     },
     {
-      "title": "RoBorregos",
-      "date": "Oct 2022 - Jun 2026",
-      "position": "Software Developer",
+      "title": "MAE (Academic mentor of excellence)",
+      "date": "Feb 2023 - Dec 2023",
+      "position": "Tutor & Software Developer",
       "images": [
         {
-          "path": "/Roborregos.png",
-          "description": "Roborregos's logo."
+          "path": "/Experience/MAE.png",
+          "description": "MAE's logo"
         },
         {
-          "path": "/Experience/MazeRobot.png",
-          "description": "RescueMaze robot (2023)"
-        },
-        {
-          "path": "/Experience/Maze.jpg",
-          "description": "On our trip to compete at RescueMaze in Xalapa."
-        },
-        {
-          "path": "/Experience/RescueMaze.png",
-          "description": "RescueMaze regional competition."
+          "path": "/Experience/MAE2.png",
+          "description": "Related instagram post from MAEs"
         }
       ],
       "links": [
         {
-          "path": "https://github.com/RoBorregos",
-          "description": "Roborregos' github"
-        },
-        {
-          "path": "https://docs.rbrgs.com/",
-          "description": "Roborregos' docs"
-        },
-        {
-          "path": "https://roborregos.com/",
-          "description": "Roborregos' website"
+          "path": "https://www.instagram.com/maestec/",
+          "description": "MAE instagram"
         }
       ],
       "description": [
-        "Representative Robotics Team from Tecnológico de Monterrey, Campus Monterrey.",
-        "Participated in national robotics competitions (Robocup Maze, Robocup@Home), representing ITESM.",
-        "Integrated locally run STT (Whisper) and VAD (Silero VAD) ML models into a speech-to-text pipeline (ROS, Python) for an xArm 6 robot, enabling voice command execution on a Jetson Xavier.",
-        "Led Human-Robot Interaction (HRI) development for RoboCup@Home and mentored the RCJ Maze team."
+        "MAE is an organization that provides academic support to college students in a variety of subjects.",
+        "Provided academic mentoring to students in mathematics, computer science, and physics courses.",
+        "Aided in the MAE webpage redesign to enhance user experience and streamline scheduling for students."
       ]
     },
     {
@@ -203,32 +229,6 @@
         "Built a course on the American healthcare system, designed to help immigrants leverage the existing programs and resources available to them.",
         "Designed and implemented over 60 responsive pages of content, and 4 activities using Bootstrap and JavaScript.",
         "Implemented utility scripts to automate common tasks (i.e, compress images and eliminate dependencies efficiently). Shared the scripts to other programmers creating courses for the organization, to streamline production."
-      ]
-    },
-    {
-      "title": "MAE (Academic mentor of excellence)",
-      "date": "Feb 2023 - Dec 2023",
-      "position": "Tutor & Software Developer",
-      "images": [
-        {
-          "path": "/Experience/MAE.png",
-          "description": "MAE's logo"
-        },
-        {
-          "path": "/Experience/MAE2.png",
-          "description": "Related instagram post from MAEs"
-        }
-      ],
-      "links": [
-        {
-          "path": "https://www.instagram.com/maestec/",
-          "description": "MAE instagram"
-        }
-      ],
-      "description": [
-        "MAE is an organization that provides academic support to college students in a variety of subjects.",
-        "Provided academic mentoring to students in mathematics, computer science, and physics courses.",
-        "Aided in the MAE webpage redesign to enhance user experience and streamline scheduling for students."
       ]
     }
   ]
