@@ -49,9 +49,7 @@ export const githubRouter = createTRPCRouter({
   fetchCommitContributions: publicProcedure
     .input(z.object({ repo_url: z.string() }))
     .query(async ({ input }) => {
-      const matchRepoData = input.repo_url.match(
-        /https:\/\/github.com\/([^\/]+)\/(.*)/,
-      );
+      const matchRepoData = /https:\/\/github.com\/([^\/]+)\/(.*)/.exec(input.repo_url);
 
       if (!matchRepoData) {
         throw new Error("Invalid repo url");
@@ -78,7 +76,7 @@ export const githubRouter = createTRPCRouter({
         if (match) {
           // Extract the total number of pages from the Link header
           const lastPageUrl = match[0].substring(1, match[0].indexOf(">"));
-          const matchResult = lastPageUrl.match(/[?&]+page=(\d+)/);
+          const matchResult = /[?&]+page=(\d+)/.exec(lastPageUrl);
           commitCount = parseInt(matchResult?.[1] ?? "-1", 10);
         } else {
           commitCount = commitData.data.length;

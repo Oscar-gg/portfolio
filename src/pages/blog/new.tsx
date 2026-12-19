@@ -45,7 +45,7 @@ export default function NewBlogPostPage() {
     setPublished(existing.published);
   }, [existing]);
 
-  const utils = api.useContext();
+  const utils = api.useUtils();
 
   const create = api.blog.create.useMutation({
     onSuccess: async (post) => {
@@ -78,7 +78,7 @@ export default function NewBlogPostPage() {
     }
   };
 
-  const isSaving = create.isLoading || update.isLoading;
+  const isSaving = create.isPending || update.isPending;
 
   const handleMediaSelect = (url: string) => {
     if (mediaPickerTarget === "cover") {
@@ -110,7 +110,7 @@ export default function NewBlogPostPage() {
         description="Blog post editor"
         path="/blog/new"
       />
-      <div className="mx-auto mb-16 mt-12 flex max-w-screen-xl flex-col px-10 lg:w-[80%]">
+      <div className="mx-auto mb-16 mt-12 flex max-w-(--breakpoint-xl) flex-col px-10 lg:w-[80%]">
         <div className="mb-4 flex items-center justify-between">
           <h1 className="text-3xl font-bold text-secondary">
             {existing ? "Edit post" : "New post"}

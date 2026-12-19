@@ -14,7 +14,7 @@ export default function MediaLibraryPage() {
         description="Manage blog images"
         path="/blog/media"
       />
-      <div className="mx-auto mb-16 mt-12 flex max-w-screen-xl flex-col gap-6 px-10 lg:w-[80%]">
+      <div className="mx-auto mb-16 mt-12 flex max-w-(--breakpoint-xl) flex-col gap-6 px-10 lg:w-[80%]">
         <div className="flex items-center justify-between">
           <h1 className="text-3xl font-bold text-secondary">Media library</h1>
           <Link href="/blog/new" className="text-palette-blue underline">

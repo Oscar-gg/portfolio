@@ -83,7 +83,7 @@ export const ProjectCard = ({
         style={{
           backgroundImage: `url('${images[0] ? images[0].path : " "}')`,
         }}
-        className="h-64 w-full border-[1px] border-white bg-white bg-contain bg-center bg-no-repeat"
+        className="h-64 w-full border border-white bg-white bg-contain bg-center bg-no-repeat"
       ></div>
       <CardContent className="mt-3 flex h-fit flex-col pb-0 text-white">
         <h4 className="mb-3 text-center text-4xl">{title}</h4>

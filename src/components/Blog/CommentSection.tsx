@@ -234,7 +234,7 @@ export const CommentSection = ({
   const [replyingTo, setReplyingTo] = useState<string | null>(null);
   const [replyContent, setReplyContent] = useState("");
   const [replyAnonymous, setReplyAnonymous] = useState(false);
-  const utils = api.useContext();
+  const utils = api.useUtils();
 
   const { data: fetchedComments } = api.blog.listComments.useQuery({
     postId,
@@ -309,10 +309,10 @@ export const CommentSection = ({
           </label>
           <Button
             type="submit"
-            disabled={addComment.isLoading || !content.trim()}
+            disabled={addComment.isPending || !content.trim()}
             className="self-end"
           >
-            {addComment.isLoading ? "Posting..." : "Post comment"}
+            {addComment.isPending ? "Posting..." : "Post comment"}
           </Button>
         </form>
       ) : (
@@ -349,9 +349,9 @@ export const CommentSection = ({
             onToggleAnonymous={(id, anonymous) =>
               toggleAnonymous.mutate({ id, anonymous })
             }
-            isReplying={addComment.isLoading}
-            isDeleting={deleteComment.isLoading}
-            isTogglingAnonymous={toggleAnonymous.isLoading}
+            isReplying={addComment.isPending}
+            isDeleting={deleteComment.isPending}
+            isTogglingAnonymous={toggleAnonymous.isPending}
           />
         ))}
       </ul>
