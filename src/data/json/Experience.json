@@ -1,7 +1,7 @@
 {
   "experience": [
     {
-      "title": "Uber - NSEC AI",
+      "title": "Uber - EngSec AI",
       "date": "Oct 2026 - Present",
       "position": "Software Engineer I",
       "images": [
@@ -12,7 +12,7 @@
       ],
       "links": [],
       "description": [
-        "Software engineer on the NSEC AI team, working with Rails."
+        "Software engineer on the EngSec AI team, working on AI guardrails."
       ]
     },
     {
