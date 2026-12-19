@@ -11,6 +11,7 @@ import {
 } from "~/components/Blog/CommentSection";
 import { db } from "~/server/db";
 import { Eye } from "lucide-react";
+import { formatLongDate } from "~/utils/date";
 
 const getInitials = (name: string | null) => {
   if (!name) return null;
@@ -73,11 +74,7 @@ export default function BlogPostPage({ post }: { post: PostProps }) {
         <div className="mb-8 flex items-center gap-4 text-sm text-quaternary">
           <span>{post.authorName}</span>
           <span>
-            {new Date(post.publishedAt).toLocaleDateString(undefined, {
-              year: "numeric",
-              month: "long",
-              day: "numeric",
-            })}
+            {formatLongDate(post.publishedAt)}
           </span>
           <span className="flex items-center gap-1">
             <Eye className="h-4 w-4" /> {post.viewCount}

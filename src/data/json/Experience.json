@@ -1,6 +1,21 @@
 {
   "experience": [
     {
+      "title": "Uber - NSEC AI",
+      "date": "Oct 2026 - Present",
+      "position": "Software Engineer I",
+      "images": [
+        {
+          "path": "/Experience/Uber.jpeg",
+          "description": "Uber Logo"
+        }
+      ],
+      "links": [],
+      "description": [
+        "Software engineer on the NSEC AI team, working with Rails."
+      ]
+    },
+    {
       "title": "Uber - M3 Metrics",
       "date": "Sep 2025 - Jan 2026",
       "position": "Software Engineering Intern",
@@ -31,15 +46,15 @@
           "description": "Entrance of San Francisco's Uber office"
         },
         {
-          "path": "/Experience/uber/Mingjie.png",
+          "path": "/Experience/uber/Mingjie.jpg",
           "description": "Picture with my Mentor, Mingjie Wang."
         },
         {
-          "path": "/Experience/uber/Sam.png",
+          "path": "/Experience/uber/Sam.jpg",
           "description": "Picture with mentor Sam Huang."
         },
         {
-          "path": "/Experience/uber/Weiqiang.png",
+          "path": "/Experience/uber/Weiqiang.jpg",
           "description": "Picture with mentor, Weiqiang Wang."
         },
         {
@@ -110,7 +125,7 @@
     },
     {
       "title": "RoBorregos",
-      "date": "Oct 2022 - Present",
+      "date": "Oct 2022 - Jun 2026",
       "position": "Software Developer",
       "images": [
         {
@@ -192,7 +207,7 @@
     },
     {
       "title": "MAE (Academic mentor of excellence)",
-      "date": "Feb 2023 - Present",
+      "date": "Feb 2023 - Jun 2026",
       "position": "Tutor & Software Developer",
       "images": [
         {

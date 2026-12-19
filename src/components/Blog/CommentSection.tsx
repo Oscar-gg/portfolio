@@ -3,6 +3,7 @@ import { signIn, useSession } from "next-auth/react";
 import { Button } from "~/components/ui/button";
 import { Textarea } from "~/components/ui/textarea";
 import { api } from "~/utils/api";
+import { formatShortDate } from "~/utils/date";
 
 export interface CommentDTO {
   id: string;
@@ -83,7 +84,7 @@ const CommentItem = ({
           {comment.deleted ? "[deleted]" : comment.author.name ?? "Anonymous"}
         </span>
         <span className="ml-auto text-xs text-quaternary">
-          {new Date(comment.createdAt).toLocaleDateString()}
+          {formatShortDate(comment.createdAt)}
         </span>
       </div>
 

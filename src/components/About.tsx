@@ -21,10 +21,10 @@ export const About = () => {
     <>
       <div className="mb-10 flex flex-row flex-wrap gap-x-3 gap-y-3">
         <p className="mx-3 mt-2 text-justify text-white lg:w-[40%]">
-          I'm a software developer passionate about building impactful products
-          and tackling complex problems. I've had the opportunity to intern at
-          Uber and work across web, mobile, and robotics projects as a member of
-          RoBorregos and Dataexpress. I'm always looking to expand my skills and
+          I'm a software engineer at Uber, passionate about building impactful
+          products and tackling complex problems. I've worked across web,
+          mobile, and robotics projects, including at Dataexpress and as a
+          member of RoBorregos. I'm always looking to expand my skills and
           contribute to fast-moving teams.
         </p>
         <div className="flex w-full flex-row flex-wrap justify-around gap-x-3 gap-y-3 lg:w-[50%]">

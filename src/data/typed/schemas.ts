@@ -1,5 +1,11 @@
 import { z } from "zod";
 
+// "2026/4/2" would be read in the local time zone, so append one to make it UTC.
+const dateSchema = z
+  .string()
+  .transform((date) => `${date} UTC`)
+  .pipe(z.coerce.date());
+
 const listElementSchema = z.object({
   title: z.string(),
   description: z.string().optional(),
@@ -53,8 +59,8 @@ export const projectsSchema = z.object({
       title: z.string(),
       github_repo: z.string().optional(),
       description: z.array(z.string()),
-      dateStart: z.string().pipe(z.coerce.date()),
-      dateEnd: z.string().pipe(z.coerce.date()),
+      dateStart: dateSchema,
+      dateEnd: dateSchema,
       links: z.array(z.object({ path: z.string(), description: z.string() })),
       result: z.string().optional(),
       images: z.array(

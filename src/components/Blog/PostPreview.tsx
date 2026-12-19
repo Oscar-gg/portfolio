@@ -1,5 +1,6 @@
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import { formatLongDate } from "~/utils/date";
 
 export const PostPreview = ({
   title,
@@ -29,11 +30,7 @@ export const PostPreview = ({
       <div className="mb-8 flex items-center gap-4 text-sm text-quaternary">
         <span>{authorName}</span>
         <span>
-          {new Date().toLocaleDateString(undefined, {
-            year: "numeric",
-            month: "long",
-            day: "numeric",
-          })}
+          {formatLongDate(new Date())}
         </span>
       </div>
 

@@ -6,6 +6,7 @@ import { Button } from "~/components/ui/button";
 import { db } from "~/server/db";
 import { api } from "~/utils/api";
 import { Eye, MessageCircle } from "lucide-react";
+import { formatLongDate } from "~/utils/date";
 
 interface BlogListItem {
   slug: string;
@@ -63,11 +64,7 @@ export default function BlogIndexPage({ posts }: { posts: BlogListItem[] }) {
               )}
               <div className="mt-4 flex items-center gap-4 text-sm text-quaternary">
                 <span>
-                  {new Date(post.publishedAt).toLocaleDateString(undefined, {
-                    year: "numeric",
-                    month: "long",
-                    day: "numeric",
-                  })}
+                  {formatLongDate(post.publishedAt)}
                 </span>
                 <span className="flex items-center gap-1">
                   <Eye className="h-4 w-4" /> {post.viewCount}
