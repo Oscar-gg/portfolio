@@ -1,45 +1,36 @@
-import { projects, competitions } from "~/data/typed/objects";
-
 import { useState } from "react";
+
+import { projects, technologiesOptions } from "~/data/typed/objects";
+
+import {
+  ProjectFilter,
+  emptyFilters,
+  filterProjects,
+  isFiltering,
+} from "./filter/projectFilter";
 import { ProjectList } from "./List/projectList";
-import { ProjectFilter } from "./filter/projectFilter";
 
-import type { TechnologyItem } from "./filter/projectFilter";
-import type { ProjectInfo } from "./card/projectCard";
+const countProjects = (technology: string) =>
+  projects.filter((project) => project.technologies.includes(technology))
+    .length;
 
-export const Projects = ({
-  additionalExperience,
-}: {
-  additionalExperience: boolean;
-}) => {
-  const items = additionalExperience ? competitions : projects;
-  const [filteredProjects, setFilteredProjects] =
-    useState<ProjectInfo[]>(items);
-  const [filterState, setFilterState] = useState({
-    technologies: [] as TechnologyItem[],
-    search: "",
-    after: "",
-    before: "",
-  });
+const technologiesByUse = [...technologiesOptions].sort(
+  (a, b) => countProjects(b) - countProjects(a),
+);
 
-  const hasFilters =
-    filterState.technologies.length > 0 ||
-    filterState.search !== "" ||
-    filterState.after !== "" ||
-    filterState.before !== "";
+export const Projects = () => {
+  const [filters, setFilters] = useState(emptyFilters);
 
   return (
     <>
       <ProjectFilter
-        projects={items}
-        setFilteredProjects={setFilteredProjects}
-        filterState={filterState}
-        setFilterState={setFilterState}
+        technologies={technologiesByUse}
+        filters={filters}
+        setFilters={setFilters}
       />
       <ProjectList
-        projects={filteredProjects}
-        hasFilters={hasFilters}
-        isProject={!additionalExperience}
+        projects={filterProjects(projects, filters)}
+        hasFilters={isFiltering(filters)}
       />
     </>
   );

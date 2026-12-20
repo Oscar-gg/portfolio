@@ -3,6 +3,7 @@ import { Home } from "~/components/Home";
 import { About } from "~/components/About";
 import { Experience } from "~/components/Experience";
 import { Projects } from "~/components/Projects";
+import { AdditionalExperience } from "~/components/AdditionalExperience";
 import { Section } from "~/components/Layout/Section";
 import { Contact } from "~/components/Contact";
 
@@ -19,10 +20,10 @@ export default function HomePage() {
         <Experience />
       </Section>
       <Section title="Projects" key="2" id="projects">
-        <Projects additionalExperience={false} />
+        <Projects />
       </Section>
       <Section title="Additional Experience" key="3" id="additionalExperience">
-        <Projects additionalExperience={true}/>
+        <AdditionalExperience />
       </Section>
       <Section title="Contact" key="4" id="contact">
         <Contact />

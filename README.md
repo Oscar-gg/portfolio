@@ -6,7 +6,6 @@ Technologies used:
 - React.js
 - Tailwind CSS
 - React Icons
-- React Select
 - Shadcn (~/components/ui)
 
 (Using T3 for further development, see TODO)

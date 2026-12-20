@@ -53,26 +53,42 @@ export const experienceSchema = z.object({
   ),
 });
 
-export const projectsSchema = z.object({
-  projects: z.array(
+const projectSchema = z.object({
+  title: z.string(),
+  github_repo: z.string().optional(),
+  description: z.array(z.string()),
+  dateStart: dateSchema,
+  dateEnd: dateSchema,
+  links: z.array(z.object({ path: z.string(), description: z.string() })),
+  result: z.string().optional(),
+  images: z.array(
     z.object({
-      title: z.string(),
-      github_repo: z.string().optional(),
-      description: z.array(z.string()),
-      dateStart: dateSchema,
-      dateEnd: dateSchema,
-      links: z.array(z.object({ path: z.string(), description: z.string() })),
-      result: z.string().optional(),
-      images: z.array(
-        z.object({
-          path: z.string(),
-          description: z.string(),
-        }),
-      ),
-      technologies: z.array(z.string()),
+      path: z.string(),
+      description: z.string(),
+      // Width / height, used to size the tile in the collage
+      aspectRatio: z.number().positive().optional(),
     }),
   ),
+  technologies: z.array(z.string()),
+});
+
+export const projectsSchema = z.object({
+  projects: z.array(projectSchema),
   technologiesOptions: z.array(z.string()),
+});
+
+export const competitionsSchema = z.object({
+  projects: z.array(
+    projectSchema.extend({
+      category: z.enum([
+        "Robotics",
+        "Competitive Programming",
+        "Hackathons",
+        "Courses",
+        "Awards",
+      ]),
+    }),
+  ),
 });
 
 export const generalSchema = z.object({

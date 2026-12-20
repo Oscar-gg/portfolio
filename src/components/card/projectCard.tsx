@@ -15,12 +15,13 @@ import { useState } from "react";
 
 import { MdExpandMore } from "react-icons/md";
 import { MdExpandLess } from "react-icons/md";
-import { api } from "~/utils/api";
+import { GithubStats } from "./githubStats";
 import { formatShortDate } from "~/utils/date";
 
 export interface ImageInfo {
   path: string;
   description: string;
+  aspectRatio?: number;
 }
 
 export interface LinkInfo {
@@ -41,13 +42,7 @@ export interface ProjectInfo {
   github_repo?: string;
 }
 
-export const ProjectCard = ({
-  projectInfo,
-  isProject,
-}: {
-  projectInfo: ProjectInfo;
-  isProject: boolean;
-}) => {
+export const ProjectCard = ({ projectInfo }: { projectInfo: ProjectInfo }) => {
   const {
     title,
     description,
@@ -60,17 +55,6 @@ export const ProjectCard = ({
   } = projectInfo;
 
   const [seeMore, setSeeMore] = useState(false);
-  const [openedCommitContributions, setOpenedCommitContributions] =
-    useState(false);
-
-  const {
-    data: commitContributions,
-    isLoading,
-    isError,
-  } = api.github.fetchCommitContributions.useQuery(
-    { repo_url: github_repo ?? "" },
-    { enabled: Boolean(github_repo) && openedCommitContributions },
-  );
 
   return (
     <Card className="relative h-fit overflow-hidden bg-black">
@@ -143,45 +127,7 @@ export const ProjectCard = ({
                     </AccordionItem>
                   </Accordion>
                 )}
-                {github_repo && (
-                  <Accordion type="single" collapsible className="w-full">
-                    <AccordionItem
-                      value="item-2"
-                      onClick={() => {
-                        setOpenedCommitContributions(true);
-                      }}
-                    >
-                      <AccordionTrigger>
-                        My contributions (github stats)
-                      </AccordionTrigger>
-                      <AccordionContent>
-                        {isLoading && <p>Loading...</p>}
-                        {isError && <p>Error while fetching</p>}
-                        {commitContributions && (
-                          <div className="flex flex-col flex-wrap gap-3">
-                            <p>
-                              Commits: {commitContributions.userCommits} out of{" "}
-                              {commitContributions.commitCount}
-                            </p>
-                            <p>Additions: {commitContributions.additions}</p>
-                            <p>Deletions: {commitContributions.deletions}</p>
-                            <p>
-                              Last commit date:{" "}
-                              {commitContributions.lastCommitDate?.toDateString() ??
-                                "Error while fetching"}
-                            </p>
-                            <a href={github_repo} target="_blank">
-                              <div className="flex flex-row items-center justify-start gap-x-3">
-                                <FaExternalLinkAlt size={20} />{" "}
-                                <p className="items-center text-lg">Link</p>
-                              </div>
-                            </a>
-                          </div>
-                        )}
-                      </AccordionContent>
-                    </AccordionItem>
-                  </Accordion>
-                )}
+                {github_repo && <GithubStats repoUrl={github_repo} />}
                 {links.length > 0 && (
                   <Accordion type="single" collapsible className="w-full">
                     <AccordionItem value="item-2">
@@ -210,9 +156,7 @@ export const ProjectCard = ({
                     <DialogTrigger>
                       <div className="mt-5 flex flex-row items-center justify-start gap-x-3">
                         <FaImage size={30} />{" "}
-                        <p className="items-center text-lg">
-                          {isProject ? "Project Images" : "Competition Images"}
-                        </p>
+                        <p className="items-center text-lg">Project Images</p>
                       </div>
                     </DialogTrigger>
                     <DialogContent>

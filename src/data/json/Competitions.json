@@ -1,7 +1,34 @@
 {
   "projects": [
     {
+      "title": "Grade Average Award",
+      "category": "Awards",
+      "description": [
+        "Top 1% of grade averages in the School of Engineering at ITESM."
+      ],
+      "result": "Top 1%",
+      "dateStart": "2026/1/1",
+      "dateEnd": "2026/12/31",
+      "links": [],
+      "images": [],
+      "technologies": []
+    },
+    {
+      "title": "Trajectory Award",
+      "category": "Awards",
+      "description": [
+        "Top 1% trajectory in the School of Engineering at ITESM."
+      ],
+      "result": "Top 1%",
+      "dateStart": "2026/1/1",
+      "dateEnd": "2026/12/31",
+      "links": [],
+      "images": [],
+      "technologies": []
+    },
+    {
       "title": "RoboCup@Home National (2026)",
+      "category": "Robotics",
       "github_repo": "https://github.com/RoBorregos/home2",
       "description": [
         "National autonomous service robot competition. Qualified for the international round."
@@ -18,7 +45,8 @@
       "images": [
         {
           "path": "/Competitions/RobocupHome2026.jpeg",
-          "description": "RoboCup@Home National 2026"
+          "description": "RoboCup@Home National 2026",
+          "aspectRatio": 1.33
         }
       ],
       "technologies": [
@@ -29,6 +57,7 @@
     },
     {
       "title": "RoboCup@Home International",
+      "category": "Robotics",
       "github_repo": "https://github.com/RoBorregos/home2",
       "description": [
         "International autonomous service robot competition held annually as part of RoboCup (Salvador-Bahia, Brazil).",
@@ -46,7 +75,8 @@
       "images": [
         {
           "path": "/Competitions/RobocupHomeBrasil.jpeg",
-          "description": "RoboCup@Home International competition in Salvador-Bahia, Brazil"
+          "description": "RoboCup@Home International competition in Salvador-Bahia, Brazil",
+          "aspectRatio": 0.75
         }
       ],
       "technologies": [
@@ -57,6 +87,7 @@
     },
     {
       "title": "RoboCup@Home National (2025)",
+      "category": "Robotics",
       "github_repo": "https://github.com/RoBorregos/home2",
       "description": [
         "National autonomous service robot competition. Led the team of 25 members, qualifying for the international round."
@@ -73,7 +104,8 @@
       "images": [
         {
           "path": "/Competitions/RobocupHome2025.JPG",
-          "description": "RoboCup@Home National 2025"
+          "description": "RoboCup@Home National 2025",
+          "aspectRatio": 1.5
         }
       ],
       "technologies": [
@@ -84,6 +116,7 @@
     },
     {
       "title": "Mexico ICPC Finals",
+      "category": "Competitive Programming",
       "description": [
         "Competed in the Mexico ICPC Finals, the premier competitive programming contest for university students in the country."
       ],
@@ -94,7 +127,8 @@
       "images": [
         {
           "path": "/Competitions/IcpcMexicoFinals.jpg",
-          "description": "Picture with School Director (left), CEO of ICPC (middle) and with the team."
+          "description": "Picture with School Director (left), CEO of ICPC (middle) and with the team.",
+          "aspectRatio": 1.5
         },
         {
           "path": "/Competitions/Icpc_team2.jpeg",
@@ -115,6 +149,7 @@
     },
     {
       "title": "RoboCup@Home National 2024",
+      "category": "Robotics",
       "github_repo": "https://github.com/RoBorregos/home-hri/",
       "description": [
         "Autonomous service robot competition. Project Manager of the Human-Robot Interaction (HRI) module."
@@ -135,7 +170,8 @@
       "images": [
         {
           "path": "/Competitions/RoboCupHome.jpeg",
-          "description": "Team at Mexican Tournament of robotics."
+          "description": "Team at Mexican Tournament of robotics.",
+          "aspectRatio": 1.53
         }
       ],
       "technologies": [
@@ -147,6 +183,7 @@
     },
     {
       "title": "Meta Hacker Cup 2023",
+      "category": "Competitive Programming",
       "description": [
         "Meta's annual international programming competition, featuring algorithmic problem-solving challenges across multiple rounds."
       ],
@@ -157,7 +194,8 @@
       "images": [
         {
           "path": "/Competitions/MetaHackerCup.png",
-          "description": "Competition landing page"
+          "description": "Competition landing page",
+          "aspectRatio": 3.15
         }
       ],
       "technologies": [
@@ -166,30 +204,188 @@
     },
     {
       "title": "17th International Science Competition",
+      "category": "Competitive Programming",
       "description": [
         "Hosted by ITESM. First-place award in an international science and technology competition."
       ],
       "result": "1st place",
-      "dateStart": "2022/1/1",
-      "dateEnd": "2022/1/1",
+      "dateStart": "2022/3/1",
+      "dateEnd": "2022/3/1",
       "links": [],
       "images": [
         {
           "path": "/Competitions/ScienceCompetition.jpeg",
-          "description": "Picture of the day at the competition"
+          "description": "Picture of the day at the competition",
+          "aspectRatio": 0.75
         }
       ],
       "technologies": [
         "C++",
         "Python"
       ]
+    },
+    {
+      "title": "RoboCup Rescue Maze 2023",
+      "category": "Robotics",
+      "github_repo": "https://github.com/RoBorregos/rescuemaze-2023",
+      "description": [
+        "Autonomous robot that solves a maze while avoiding obstacles and identifying victims. Competed in Monterrey and at the national competition in Xalapa, Veracruz.",
+        "Developed the robot's control system in C++ and Arduino, with a PID controller and support for IMU, distance, and color sensors, and integrated it with the other modules using ROS.",
+        "Worked on the vision system, training a TensorFlow Lite character recognition model to run on a Jetson Nano."
+      ],
+      "dateStart": "2022/10/1",
+      "dateEnd": "2023/4/1",
+      "links": [
+        {
+          "path": "https://docs.rbrgs.com/RescueMaze/",
+          "description": "Documentation"
+        },
+        {
+          "path": "https://github.com/RoBorregos/rescuemaze-2023",
+          "description": "GitHub Repository"
+        }
+      ],
+      "images": [
+        {
+          "path": "/Experience/RescueMaze.png",
+          "description": "RescueMaze regional competition.",
+          "aspectRatio": 1.01
+        },
+        {
+          "path": "/Experience/MazeRobot.png",
+          "description": "RescueMaze robot (2023)"
+        },
+        {
+          "path": "/Experience/Maze.jpg",
+          "description": "On our trip to compete at RescueMaze in Xalapa."
+        }
+      ],
+      "technologies": [
+        "C++",
+        "Arduino",
+        "ROS",
+        "Python",
+        "TensorFlow Lite"
+      ]
+    },
+    {
+      "title": "London Hackathon",
+      "category": "Hackathons",
+      "github_repo": "https://github.com/CarlosMtz1281/Hack_London",
+      "description": [
+        "Hackathon organized by Imperial College Business School, Tecnológico de Monterrey, and other organizations.",
+        "Built a mobile app with my team using React Native and a database, working mainly on the backend."
+      ],
+      "dateStart": "2022/11/1",
+      "dateEnd": "2022/11/1",
+      "links": [
+        {
+          "path": "https://github.com/CarlosMtz1281/Hack_London",
+          "description": "GitHub Repository"
+        }
+      ],
+      "images": [
+        {
+          "path": "/Competitions/HackLondon.jpg",
+          "description": "Screen from the team's mobile app",
+          "aspectRatio": 0.53
+        }
+      ],
+      "technologies": [
+        "React Native"
+      ]
+    },
+    {
+      "title": "HackMTY 2022",
+      "category": "Hackathons",
+      "github_repo": "https://github.com/Oscar-gg/Atemoc",
+      "description": [
+        "My first hackathon, and the largest student hackathon in Mexico.",
+        "Built Atemoc in under 24 hours with a team of four: a mobile app that compares a user's water consumption with recommended levels and suggests ways to save, made during a water shortage in northern Mexico."
+      ],
+      "dateStart": "2022/9/1",
+      "dateEnd": "2022/9/1",
+      "links": [
+        {
+          "path": "https://github.com/Oscar-gg/Atemoc",
+          "description": "GitHub Repository"
+        }
+      ],
+      "images": [
+        {
+          "path": "/Competitions/HackMty2022.jpg",
+          "description": "At HackMTY 2022",
+          "aspectRatio": 0.67
+        },
+        {
+          "path": "/Competitions/Atemoc.jpg",
+          "description": "Weekly water consumption in Atemoc"
+        }
+      ],
+      "technologies": [
+        "Python",
+        "Kivy"
+      ]
+    },
+    {
+      "title": "Competitive Programming Group",
+      "category": "Competitive Programming",
+      "description": [
+        "Joined the weekly student meetings at Tecnológico de Monterrey to solve problems and study data structures and algorithms."
+      ],
+      "dateStart": "2022/8/1",
+      "dateEnd": "2022/8/1",
+      "links": [
+        {
+          "path": "https://github.com/Oscar-gg/Programacion-Competitiva",
+          "description": "Solved problems"
+        }
+      ],
+      "images": [],
+      "technologies": [
+        "C++"
+      ]
+    },
+    {
+      "title": "Robochamp",
+      "category": "Robotics",
+      "description": [
+        "Built a remote-controlled Arduino robot in a team of four to complete a series of challenges. I was in charge of the programming."
+      ],
+      "result": "3rd place",
+      "dateStart": "2022/4/1",
+      "dateEnd": "2022/4/1",
+      "links": [
+        {
+          "path": "https://www.instagram.com/p/CdZSOt1OSqr/",
+          "description": "Instagram post"
+        }
+      ],
+      "images": [
+        {
+          "path": "/Competitions/Robochamp.jpg",
+          "description": "Award ceremony with the team",
+          "aspectRatio": 0.75
+        }
+      ],
+      "technologies": [
+        "Arduino"
+      ]
+    },
+    {
+      "title": "IB Computer Science",
+      "category": "Courses",
+      "description": [
+        "My first formal computer science education, at PrepaTec Valle Alto. Covered the fundamentals, object-oriented programming, and Java through desktop and mobile projects."
+      ],
+      "result": "Score: 7/7",
+      "dateStart": "2020/8/1",
+      "dateEnd": "2022/5/1",
+      "links": [],
+      "images": [],
+      "technologies": [
+        "Java"
+      ]
     }
-  ],
-  "technologiesOptions": [
-    "C++",
-    "Docker",
-    "Python",
-    "ROS",
-    "Whisper"
   ]
 }
