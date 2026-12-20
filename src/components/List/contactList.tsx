@@ -1,29 +1,31 @@
-import { FaGithub } from "react-icons/fa";
-import { TiSocialLinkedinCircular } from "react-icons/ti";
+import { FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
 
-import { IoMail } from "react-icons/io5";
 import { contact } from "~/data/typed/objects";
+import { cn } from "~/utils/utils";
+import { pillLinkStyle } from "../pillLink";
 
-export const ContactList = () => {
-  return (
-    <div className="flex flex-row items-center justify-center gap-x-4 gap-y-4 ">
-      <a href={contact.github} target="_blank">
-        <FaGithub
-          className="animate-pulseButton rounded-full"
-          color="white"
-          size="40"
-        />
+const links = [
+  { name: "GitHub", href: contact.github, Icon: FiGithub },
+  { name: "LinkedIn", href: contact.linkedin, Icon: FiLinkedin },
+  { name: "Email", href: `mailto:${contact.email}`, Icon: FiMail },
+];
+
+export const ContactList = () => (
+  <div className="flex flex-row flex-wrap items-center justify-center gap-2 sm:gap-3.5">
+    {links.map(({ name, href, Icon }) => (
+      <a
+        key={name}
+        href={href}
+        target="_blank"
+        // Narrower on phones, so the three fit in one row
+        className={cn(
+          pillLinkStyle,
+          "max-sm:gap-x-1.5 max-sm:px-3 max-sm:text-sm",
+        )}
+      >
+        <Icon aria-hidden className="h-4 w-4" />
+        {name}
       </a>
-      <a href={contact.linkedin} target="_blank">
-        <TiSocialLinkedinCircular
-          className="animate-pulseButton rounded-full"
-          color="white"
-          size="40"
-        />
-      </a>
-      <a href={`mailto:${contact.email}`} target="_blank">
-        <IoMail className="animate-pulseButton" color="white" size="40" />
-      </a>
-    </div>
-  );
-};
+    ))}
+  </div>
+);

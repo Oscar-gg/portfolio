@@ -8,6 +8,7 @@ import {
   aboutSchema,
   experienceSchema,
   projectsSchema,
+  competitionsSchema,
   generalSchema,
 } from "./schemas";
 
@@ -27,7 +28,7 @@ const projectsInfo = projectsSchema.parse(Projects);
 
 export const projects = projectsInfo.projects;
 
-const competitionsInfo = projectsSchema.parse(Competitions);
+const competitionsInfo = competitionsSchema.parse(Competitions);
 
 export const competitions = competitionsInfo.projects;
 

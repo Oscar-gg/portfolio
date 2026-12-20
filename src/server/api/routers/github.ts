@@ -25,12 +25,14 @@ interface QuerySchema {
     defaultBranchRef: {
       target: {
         history: {
-          edges: {
-            node: {
-              additions: number;
-              deletions: number;
-            };
+          nodes: {
+            additions: number;
+            deletions: number;
           }[];
+          pageInfo: {
+            hasNextPage: boolean;
+            endCursor: string | null;
+          };
         };
       };
     };
@@ -49,7 +51,7 @@ export const githubRouter = createTRPCRouter({
   fetchCommitContributions: publicProcedure
     .input(z.object({ repo_url: z.string() }))
     .query(async ({ input }) => {
-      const matchRepoData = /https:\/\/github.com\/([^\/]+)\/(.*)/.exec(input.repo_url);
+      const matchRepoData = /https:\/\/github\.com\/([^\/]+)\/([^\/]+)/.exec(input.repo_url);
 
       if (!matchRepoData) {
         throw new Error("Invalid repo url");
@@ -90,46 +92,11 @@ export const githubRouter = createTRPCRouter({
         githubRepo: repo,
       });
 
-      let additions = 0;
-      let deletions = 0;
-      let userCommits = 0;
+      const userHistory = await getUserCommits({ owner, repo });
 
-      const response = await graphqlWithAuth<QuerySchema>(
-        `
-          query GetUserCommitHistory($owner: String!, $repo: String!, $email: [String!]) {
-            repository(owner: $owner, name: $repo) {
-              defaultBranchRef {
-                target {
-                  ... on Commit {
-                    history(author: {emails: $email}) {
-                      edges {
-                        node {
-                          additions
-                          deletions
-                        }
-                      }
-                    }
-                  }
-                }
-              }
-            }
-          }
-    `,
-        {
-          owner: owner,
-          repo: repo,
-          email: [githubEmail, githubNoReplyEmail],
-        },
-      );
-
-      userCommits =
-        response.repository.defaultBranchRef.target.history.edges.length;
-      response.repository.defaultBranchRef.target.history.edges.forEach(
-        (edge) => {
-          additions += edge.node.additions;
-          deletions += edge.node.deletions;
-        },
-      );
+      const userCommits = userHistory.length;
+      const additions = userHistory.reduce((sum, c) => sum + c.additions, 0);
+      const deletions = userHistory.reduce((sum, c) => sum + c.deletions, 0);
 
       return {
         userCommits,
@@ -140,6 +107,58 @@ export const githubRouter = createTRPCRouter({
       };
     }),
 });
+
+/** GitHub returns at most 100 commits per request, so this reads every page. */
+const getUserCommits = async ({
+  owner,
+  repo,
+}: {
+  owner: string;
+  repo: string;
+}) => {
+  const commits: { additions: number; deletions: number }[] = [];
+  let cursor: string | null = null;
+
+  do {
+    const response: QuerySchema = await graphqlWithAuth<QuerySchema>(
+      `
+        query GetUserCommitHistory($owner: String!, $repo: String!, $email: [String!], $cursor: String) {
+          repository(owner: $owner, name: $repo) {
+            defaultBranchRef {
+              target {
+                ... on Commit {
+                  history(first: 100, after: $cursor, author: {emails: $email}) {
+                    nodes {
+                      additions
+                      deletions
+                    }
+                    pageInfo {
+                      hasNextPage
+                      endCursor
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      `,
+      {
+        owner,
+        repo,
+        email: [githubEmail, githubNoReplyEmail],
+        cursor,
+      },
+    );
+
+    const { nodes, pageInfo } =
+      response.repository.defaultBranchRef.target.history;
+    commits.push(...nodes);
+    cursor = pageInfo.hasNextPage ? pageInfo.endCursor : null;
+  } while (cursor);
+
+  return commits;
+};
 
 const getLastCommitDate = async ({
   githubOwner,

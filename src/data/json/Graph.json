@@ -1,0 +1,464 @@
+{
+  "concepts": [
+    {
+      "name": "Uber",
+      "type": "Company",
+      "description": "Where I interned twice and now work as a software engineer.",
+      "keywords": [
+        "job",
+        "work",
+        "company"
+      ],
+      "connects": [
+        "Uber - EngSec AI",
+        "Uber - M3 Metrics",
+        "Uber - UberSTAR"
+      ]
+    },
+    {
+      "name": "ITESM",
+      "type": "University",
+      "description": "Tecnológico de Monterrey, where I studied Computer Science and Technology (2022 - 2026).",
+      "keywords": [
+        "tec",
+        "university",
+        "college",
+        "education",
+        "degree",
+        "bachelor",
+        "school",
+        "computer science"
+      ],
+      "connects": [
+        "RoBorregos",
+        "On Campus Intern",
+        "MAE (Academic mentor of excellence)",
+        "Grade Average Award",
+        "Trajectory Award",
+        "Competitive Programming Group",
+        "17th International Science Competition",
+        "London Hackathon",
+        "Calendar Tool"
+      ]
+    },
+    {
+      "name": "Artificial Intelligence",
+      "description": "Products and tools built with large language models.",
+      "keywords": [
+        "ai",
+        "llm",
+        "genai",
+        "gpt",
+        "agents",
+        "chatbot",
+        "machine learning"
+      ],
+      "connects": [
+        "Uber - EngSec AI",
+        "Uber - UberSTAR",
+        "oassistant",
+        "Tenor",
+        "BanCoach",
+        "OpenAI API",
+        "LangChain",
+        "Machine Learning"
+      ]
+    },
+    {
+      "name": "AI Guardrails",
+      "description": "Keeping AI systems safe to use.",
+      "keywords": [
+        "security",
+        "safety",
+        "ai"
+      ],
+      "connects": [
+        "Uber - EngSec AI",
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "name": "Machine Learning",
+      "description": "Models for speech, vision, and recognition.",
+      "keywords": [
+        "ml",
+        "ai",
+        "models",
+        "deep learning"
+      ],
+      "connects": [
+        "RoBorregos",
+        "On Campus Intern",
+        "RoboCup Rescue Maze 2023",
+        "TensorFlow Lite",
+        "Computer Vision",
+        "Speech Recognition"
+      ]
+    },
+    {
+      "name": "Computer Vision",
+      "description": "Detecting people, characters, and objects in images.",
+      "keywords": [
+        "images",
+        "ocr",
+        "detection",
+        "cv"
+      ],
+      "connects": [
+        "On Campus Intern",
+        "RoboCup Rescue Maze 2023",
+        "YOLO",
+        "TensorFlow Lite",
+        "torchreid"
+      ]
+    },
+    {
+      "name": "Speech Recognition",
+      "description": "Turning voice commands into text on a robot.",
+      "keywords": [
+        "voice",
+        "stt",
+        "audio",
+        "vad"
+      ],
+      "connects": [
+        "RoBorregos",
+        "RoboCup@Home National 2024",
+        "Whisper",
+        "Human-Robot Interaction"
+      ]
+    },
+    {
+      "name": "Human-Robot Interaction",
+      "description": "How people talk to and work with robots.",
+      "keywords": [
+        "hri"
+      ],
+      "connects": [
+        "RoBorregos",
+        "RoboCup@Home National 2024",
+        "RoboCup@Home International"
+      ]
+    },
+    {
+      "name": "Robotics",
+      "description": "Autonomous and remote-controlled robots.",
+      "keywords": [
+        "robots",
+        "hardware"
+      ],
+      "connects": [
+        "RoBorregos",
+        "RoboCup@Home National (2026)",
+        "RoboCup@Home International",
+        "RoboCup@Home National (2025)",
+        "RoboCup@Home National 2024",
+        "RoboCup Rescue Maze 2023",
+        "Robochamp",
+        "ROS",
+        "Arduino",
+        "Human-Robot Interaction"
+      ]
+    },
+    {
+      "name": "Internet of Things",
+      "description": "Web platforms connected to sensors and microcontrollers.",
+      "keywords": [
+        "iot",
+        "hardware",
+        "sensors",
+        "esp32"
+      ],
+      "connects": [
+        "Smart Office",
+        "Smart Resource Manager",
+        "Roborregos Warehouse",
+        "Arduino",
+        "Websockets"
+      ]
+    },
+    {
+      "name": "Distributed Systems",
+      "description": "Systems that run across many machines.",
+      "keywords": [
+        "backend",
+        "infrastructure",
+        "scale",
+        "scalability"
+      ],
+      "connects": [
+        "Uber - M3 Metrics",
+        "Go",
+        "Thrift"
+      ]
+    },
+    {
+      "name": "Observability",
+      "description": "Metrics about production systems and what they cost.",
+      "keywords": [
+        "metrics",
+        "monitoring",
+        "infrastructure"
+      ],
+      "connects": [
+        "Uber - M3 Metrics"
+      ]
+    },
+    {
+      "name": "Performance",
+      "description": "Making queries faster and cheaper.",
+      "keywords": [
+        "optimization",
+        "latency",
+        "cost",
+        "speed"
+      ],
+      "connects": [
+        "Uber - M3 Metrics",
+        "Uber - UberSTAR"
+      ]
+    },
+    {
+      "name": "Data Pipelines",
+      "description": "Moving data between services.",
+      "keywords": [
+        "etl",
+        "elt",
+        "data engineering"
+      ],
+      "connects": [
+        "Dataexpress",
+        "Google Cloud"
+      ]
+    },
+    {
+      "name": "Web Development",
+      "description": "Full-stack web applications.",
+      "keywords": [
+        "frontend",
+        "backend",
+        "fullstack",
+        "full-stack",
+        "website"
+      ],
+      "connects": [
+        "Dataexpress",
+        "On Campus Intern",
+        "Virtual Learning Center",
+        "Tenor",
+        "Smart Office",
+        "Smart Resource Manager",
+        "Joyas Jeans Webpage",
+        "BanCoach",
+        "Roborregos Warehouse",
+        "Calendar Tool",
+        "Event Manager"
+      ]
+    },
+    {
+      "name": "Mobile Development",
+      "description": "Apps for phones.",
+      "keywords": [
+        "android",
+        "ios",
+        "apps"
+      ],
+      "connects": [
+        "oassistant",
+        "Task Register",
+        "London Hackathon",
+        "HackMTY 2022",
+        "Kotlin",
+        "React Native",
+        "Kivy",
+        "Android Studio"
+      ]
+    },
+    {
+      "name": "Automation",
+      "description": "Scripts that take care of repetitive work.",
+      "keywords": [
+        "scripts",
+        "scripting",
+        "productivity"
+      ],
+      "connects": [
+        "Automation Scripts",
+        "Virtual Learning Center"
+      ]
+    },
+    {
+      "name": "Competitive Programming",
+      "description": "Solving algorithmic problems against the clock.",
+      "keywords": [
+        "algorithms",
+        "data structures",
+        "icpc",
+        "contest",
+        "codeforces"
+      ],
+      "connects": [
+        "Mexico ICPC Finals",
+        "Meta Hacker Cup 2023",
+        "17th International Science Competition",
+        "Competitive Programming Group",
+        "C++"
+      ]
+    },
+    {
+      "name": "Hackathons",
+      "description": "Building a working product in a day or two.",
+      "keywords": [
+        "hackathon",
+        "contest"
+      ],
+      "connects": [
+        "London Hackathon",
+        "HackMTY 2022",
+        "BanCoach",
+        "Smart Resource Manager"
+      ]
+    },
+    {
+      "name": "Teaching & Mentoring",
+      "description": "Helping others learn.",
+      "keywords": [
+        "tutor",
+        "mentor",
+        "education"
+      ],
+      "connects": [
+        "MAE (Academic mentor of excellence)",
+        "RoBorregos",
+        "Virtual Learning Center"
+      ]
+    },
+    {
+      "name": "Leadership",
+      "description": "Leading teams and modules.",
+      "keywords": [
+        "lead",
+        "project manager",
+        "management",
+        "teamwork"
+      ],
+      "connects": [
+        "RoBorregos",
+        "RoboCup@Home National (2025)",
+        "RoboCup@Home National 2024",
+        "RoboCup@Home International"
+      ]
+    },
+    {
+      "name": "Social Impact",
+      "description": "Projects that help a community.",
+      "keywords": [
+        "social service",
+        "volunteering",
+        "community"
+      ],
+      "connects": [
+        "Virtual Learning Center",
+        "HackMTY 2022"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "from": "RoBorregos",
+      "to": [
+        "RoboCup@Home National (2026)",
+        "RoboCup@Home International",
+        "RoboCup@Home National (2025)",
+        "RoboCup@Home National 2024",
+        "RoboCup Rescue Maze 2023",
+        "Roborregos Warehouse",
+        "Event Manager",
+        "Calendar Tool"
+      ]
+    }
+  ],
+  "experienceTechnologies": {
+    "Uber - M3 Metrics": [
+      "Go",
+      "Thrift"
+    ],
+    "Uber - UberSTAR": [
+      "LangChain",
+      "gRPC",
+      "Java",
+      "Hive"
+    ],
+    "On Campus Intern": [
+      "Docker",
+      "Next.js",
+      "AWS",
+      "YOLO",
+      "torchreid"
+    ],
+    "RoBorregos": [
+      "ROS",
+      "Python",
+      "Whisper"
+    ],
+    "Dataexpress": [
+      "Next.js",
+      "Node.js",
+      "Python",
+      "Google Cloud"
+    ],
+    "Virtual Learning Center": [
+      "Bootstrap",
+      "Javascript"
+    ]
+  },
+  "technologyNames": {
+    "Next": "Next.js"
+  },
+  "technologyKeywords": {
+    "Typescript": [
+      "ts"
+    ],
+    "Javascript": [
+      "js"
+    ],
+    "Next.js": [
+      "nextjs"
+    ],
+    "Go": [
+      "golang"
+    ],
+    "C++": [
+      "cpp"
+    ],
+    "Node.js": [
+      "nodejs"
+    ],
+    "ROS": [
+      "robot operating system"
+    ],
+    "AWS": [
+      "amazon",
+      "cloud"
+    ],
+    "Google Cloud": [
+      "gcp",
+      "cloud"
+    ],
+    "Prisma": [
+      "database",
+      "orm",
+      "sql"
+    ],
+    "Supabase": [
+      "database",
+      "postgres"
+    ],
+    "Firebase": [
+      "database"
+    ],
+    "Docker": [
+      "containers"
+    ]
+  }
+}

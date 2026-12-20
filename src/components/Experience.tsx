@@ -1,4 +1,4 @@
-import { experience } from "~/data/typed/objects";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 
 import { Card, CardContent } from "~/components/ui/card";
 import {
@@ -7,69 +7,58 @@ import {
   CarouselItem,
   type CarouselApi,
 } from "~/components/ui/carousel";
-import { type RefObject, useEffect, useRef, useState } from "react";
+import { experience } from "~/data/typed/objects";
+import { cn } from "~/utils/utils";
 import { ExperienceCard } from "./card/experienceCard";
-import { Button } from "./ui/button";
-import { twMerge } from "tailwind-merge";
-
-const handleSelected = ({
-  index,
-  buttonReferences,
-}: {
-  index: number;
-  buttonReferences: RefObject<HTMLButtonElement[]>;
-}) => {
-  if (!buttonReferences?.current) return;
-  for (let i = 0; i < buttonReferences.current.length; i++) {
-    if (i === index) {
-      buttonReferences.current[i]?.classList.add("border-2");
-    } else {
-      buttonReferences.current[i]?.classList.remove("border-2");
-    }
-  }
-};
+import { ExperienceTimeline } from "./ExperienceTimeline";
 
 export const Experience = () => {
   const [api, setApi] = useState<CarouselApi>();
+  const [selected, setSelected] = useState(0);
+  const carouselRef = useRef<HTMLDivElement>(null);
+  const previousHeight = useRef<number | null>(null);
 
   useEffect(() => {
-    if (!api) {
-      return;
-    }
+    if (!api) return;
 
-    api.on("select", () => {
-      handleSelected({ index: api.selectedScrollSnap(), buttonReferences });
-    });
+    const handleSelect = () => {
+      previousHeight.current = carouselRef.current?.offsetHeight ?? null;
+      setSelected(api.selectedScrollSnap());
+    };
+    api.on("select", handleSelect);
+    return () => {
+      api.off("select", handleSelect);
+    };
   }, [api]);
 
-  const experienceNames = experience.map((element) => element.title);
-  const buttonReferences = useRef<HTMLButtonElement[]>([]);
+  // Each job has its own height, so move smoothly from one to the next
+  useLayoutEffect(() => {
+    const carousel = carouselRef.current;
+    const from = previousHeight.current;
+    if (!carousel || from === null) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const animation = carousel.animate(
+      [{ height: `${from}px` }, { height: `${carousel.offsetHeight}px` }],
+      { duration: 300, easing: "ease-out" },
+    );
+    return () => animation.cancel();
+  }, [selected]);
 
   return (
     <div>
-      <div className="my-4 flex flex-row flex-wrap items-center gap-3">
-        {experienceNames.map((element, index) => (
-          <Button
-            onClick={() => {
-              api?.scrollTo(index);
-            }}
-            key={element}
-            ref={(ref) => {
-              if (ref) buttonReferences.current[index] = ref;
-            }}
-            className={twMerge(
-              "text-white duration-300 hover:bg-zinc-900",
-              index === 0 && "border-2",
-            )}
-          >
-            {element}
-          </Button>
-        ))}
-      </div>
-      <Carousel setApi={setApi} className="w-full">
-        <CarouselContent>
-          {experience.map((element) => (
-            <CarouselItem key={element.title}>
+      <ExperienceTimeline
+        items={experience}
+        selected={selected}
+        onSelect={(index) => api?.scrollTo(index)}
+      />
+      <Carousel ref={carouselRef} setApi={setApi} className="w-full">
+        <CarouselContent className="items-start">
+          {experience.map((element, index) => (
+            // Only the selected job takes up space, or the longest one would set the height
+            <CarouselItem
+              key={element.title}
+              className={cn(index !== selected && "h-0")}
+            >
               <Card className="bg-black">
                 <CardContent>
                   <ExperienceCard {...element} />

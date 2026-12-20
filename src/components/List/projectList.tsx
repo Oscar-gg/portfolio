@@ -4,12 +4,10 @@ export const ProjectList = ({
   projects,
   hasFilters,
   sortDate = true,
-  isProject = true,
 }: {
   projects: ProjectInfo[];
   hasFilters: boolean;
   sortDate?: boolean;
-  isProject?: boolean;
 }) => {
   if (sortDate) {
     projects.sort((a, b) => {
@@ -30,7 +28,7 @@ export const ProjectList = ({
         <p className="mb-4 text-white">
           Showing {visibleProjects.length} of {projects.length}{" "}
           {hasFilters && "filtered "}
-          {isProject ? "projects" : "items"}.
+          projects.
         </p>
       )}
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
@@ -39,7 +37,6 @@ export const ProjectList = ({
             <ProjectCard
               key={project.title}
               projectInfo={project}
-              isProject={isProject}
             />
           ))
         ) : (
