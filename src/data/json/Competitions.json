@@ -10,7 +10,13 @@
       "dateStart": "2026/1/1",
       "dateEnd": "2026/12/31",
       "links": [],
-      "images": [],
+      "images": [
+        {
+          "path": "/Competitions/GradeAverageAward.jpg",
+          "description": "At the Tec Engineering Awards",
+          "aspectRatio": 0.75
+        }
+      ],
       "technologies": []
     },
     {
@@ -23,7 +29,14 @@
       "dateStart": "2026/1/1",
       "dateEnd": "2026/12/31",
       "links": [],
-      "images": [],
+      "images": [
+        {
+          "path": "/Competitions/TrajectoryAward.jpg",
+          "description": "Award recipients at the Tec Engineering Awards",
+          "aspectRatio": 1.33,
+          "position": "90% 50%"
+        }
+      ],
       "technologies": []
     },
     {
@@ -334,14 +347,20 @@
         "Joined the weekly student meetings at Tecnológico de Monterrey to solve problems and study data structures and algorithms."
       ],
       "dateStart": "2022/8/1",
-      "dateEnd": "2022/8/1",
+      "dateEnd": "2026/6/1",
       "links": [
         {
           "path": "https://github.com/Oscar-gg/Programacion-Competitiva",
           "description": "Solved problems"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "path": "/Competitions/CompetitiveProgrammingGroup.jpg",
+          "description": "Competitive programming group of Tecnológico de Monterrey",
+          "aspectRatio": 1.78
+        }
+      ],
       "technologies": [
         "C++"
       ]

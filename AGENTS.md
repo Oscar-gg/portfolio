@@ -30,12 +30,16 @@ There are no automated tests. Before finishing, run lint, typecheck and build, a
 
 ## Editing content
 
-- `Experience.json` is shown in file order: keep it sorted by end date, newest first. Its dates are free text.
+- `Experience.json` is shown in file order: keep it sorted by end date, newest first. Its dates are free text. Add a `shortTitle` if the title is too long for the timeline.
 - `Projects.json` and `Competitions.json` (the "Additional Experience" collage) are sorted by `dateEnd` in code. Write dates as `2026/5/1`.
 - In `Competitions.json`:
   - `category` must be one of the values in `schemas.ts`. A new category also needs an icon in `collageTile.tsx`.
   - The collage only shows months. When just the year is known, use January 1 to December 31 and it shows "2026".
   - Set `aspectRatio` (width / height) on the first image of each item, so the tile fits the photo.
+  - If a narrow tile crops out the important part of a photo, set `position` on that image (`"90% 50%"` keeps the right side).
+- `Graph.json` has what the graph below the "Additional Experience" collage can't get from the other files: ideas, links between items, and the technologies of each job. The other nodes come from `Experience.json`, `Projects.json` and `Competitions.json`.
+  - Items are referenced by their exact title. If you rename or remove one, update `Graph.json` too, or the build fails.
+  - New projects and activities show up by themselves, connected to their technologies. Add them to the `connects` list of the ideas they relate to.
 - Don't edit `technologiesOptions` in `Projects.json` by hand: a pre-commit hook generates it. The hook also formats the JSON files (2 spaces, final newline).
 - Resize large photos before adding them (about 1920px on the longest side, under 900 KB).
 - The content is about a real person. Don't invent dates, results or descriptions; ask when something is missing.

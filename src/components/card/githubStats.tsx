@@ -43,9 +43,9 @@ export const GithubStats = ({ repoUrl }: { repoUrl: string }) => {
                   "Error while fetching"}
               </p>
               <a href={repoUrl} target="_blank">
-                <div className="flex flex-row items-center justify-start gap-x-3">
-                  <FaExternalLinkAlt size={20} />{" "}
-                  <p className="items-center text-lg">Link</p>
+                <div className="flex flex-row items-center justify-start gap-x-2">
+                  <FaExternalLinkAlt className="shrink-0" size={16} />{" "}
+                  <p className="items-center text-base">Link</p>
                 </div>
               </a>
             </div>

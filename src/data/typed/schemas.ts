@@ -39,6 +39,8 @@ export const experienceSchema = z.object({
   experience: z.array(
     z.object({
       title: z.string(),
+      /** Used in the timeline when the title is too long. */
+      shortTitle: z.string().optional(),
       date: z.string(),
       position: z.string(),
       images: z.array(
@@ -67,6 +69,8 @@ const projectSchema = z.object({
       description: z.string(),
       // Width / height, used to size the tile in the collage
       aspectRatio: z.number().positive().optional(),
+      // Part of the photo to keep when its tile is narrower, as a CSS object-position
+      position: z.string().optional(),
     }),
   ),
   technologies: z.array(z.string()),
@@ -89,6 +93,23 @@ export const competitionsSchema = z.object({
       ]),
     }),
   ),
+});
+
+/** Names in `connects`, `links` and `experienceTechnologies` are the titles used in the other files. */
+export const graphSchema = z.object({
+  concepts: z.array(
+    z.object({
+      name: z.string(),
+      type: z.string().default("Idea"),
+      description: z.string(),
+      keywords: z.array(z.string()),
+      connects: z.array(z.string()),
+    }),
+  ),
+  links: z.array(z.object({ from: z.string(), to: z.array(z.string()) })),
+  experienceTechnologies: z.record(z.string(), z.array(z.string())),
+  technologyNames: z.record(z.string(), z.string()),
+  technologyKeywords: z.record(z.string(), z.array(z.string())),
 });
 
 export const generalSchema = z.object({

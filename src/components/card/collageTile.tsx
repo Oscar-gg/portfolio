@@ -55,6 +55,7 @@ export const CollageTile = ({ item }: { item: CollageItem }) => {
               src={image.path}
               alt=""
               loading="lazy"
+              style={{ objectPosition: image.position }}
               className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none"
             />
           ) : (
@@ -116,7 +117,7 @@ export const CollageTile = ({ item }: { item: CollageItem }) => {
                   target="_blank"
                   className="flex flex-row items-center gap-x-2 hover:underline"
                 >
-                  <FaExternalLinkAlt aria-hidden />
+                  <FaExternalLinkAlt aria-hidden className="shrink-0" />
                   {link.description}
                 </a>
               ))}

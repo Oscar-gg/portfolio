@@ -30,9 +30,9 @@ export const ImageCarousel = ({ images }: { images: ImageInfo[] }) => {
   }, [api]);
 
   return (
-    <div className="m-2 h-full w-full ">
+    <div className="my-2 h-full w-full">
       <Carousel setApi={setApi} className="h-full w-full">
-        <CarouselContent className="h-full w-full">
+        <CarouselContent className="h-full">
           {images.map((image) => (
             <CarouselItem
               className="h-full max-h-full w-full max-w-full bg-background"

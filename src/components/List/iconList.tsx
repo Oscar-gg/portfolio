@@ -26,17 +26,16 @@ const IconItem = ({
   >
     <img
       className={cn(
-        "h-28 w-auto ",
-        size === "small" && "h-16  w-auto",
-        size === "medium" && "h-28  w-auto",
-        size === "large" && "h-36  w-auto",
+        "h-10 w-auto",
+        size === "medium" && "sm:h-16",
+        size === "large" && "sm:h-20",
       )}
       src={element.image}
       alt={element.title}
     />
-    <div className="m-5 flex w-full flex-col items-center justify-between align-middle text-white">
-      <h3 className="text-2xl md:text-3xl">{element.title}</h3>
-      {element.description && <p>{element.description}</p>}
+    <div className="flex w-full min-w-0 px-1 sm:px-3 flex-col items-center justify-between align-middle text-white">
+      <h3 className="sm:text-xl">{element.title}</h3>
+      {element.description && <p className="text-sm">{element.description}</p>}
     </div>
   </div>
 );
@@ -61,7 +60,7 @@ export const IconList = ({
     <div className="">
       <div
         className={cn(
-          "grid grid-cols-1 flex-row flex-wrap gap-3 rounded-md sm:grid-cols-2 lg:grid-cols-3",
+          "grid grid-cols-2 flex-row flex-wrap gap-3 rounded-md lg:grid-cols-3",
           size === "small" && "md:flex",
           className,
         )}

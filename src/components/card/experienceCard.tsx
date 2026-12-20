@@ -81,13 +81,13 @@ export const ExperienceCard = ({
           <AccordionItem value="item-1">
             <AccordionTrigger>More</AccordionTrigger>
             <AccordionContent>
-              <div className="flex flex-row flex-wrap gap-6">
+              <div className="flex flex-row flex-wrap gap-x-6 gap-y-3">
                 {images.length > 1 && (
                   <Dialog>
                     <DialogTrigger>
-                      <div className="flex flex-row items-center justify-start gap-x-3">
-                        <FaImage size={40} />{" "}
-                        <p className="items-center text-lg">See Images</p>
+                      <div className="flex flex-row items-center justify-start gap-x-2">
+                        <FaImage className="shrink-0" size={18} />{" "}
+                        <p className="items-center text-base">See Images</p>
                       </div>
                     </DialogTrigger>
                     <DialogContent className="flex flex-col items-center">
@@ -98,9 +98,9 @@ export const ExperienceCard = ({
                 )}
                 {links?.map((link) => (
                   <a key={link.path} href={link.path} target="_blank">
-                    <div className="flex flex-row items-center justify-start gap-x-3">
-                      <FaExternalLinkAlt size={35} />{" "}
-                      <p className="items-center text-lg">{link.description}</p>
+                    <div className="flex flex-row items-center justify-start gap-x-2">
+                      <FaExternalLinkAlt className="shrink-0" size={16} />{" "}
+                      <p className="items-center text-base">{link.description}</p>
                     </div>
                   </a>
                 ))}

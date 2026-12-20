@@ -33,7 +33,7 @@ export const About = () => {
               <TooltipProvider delayDuration={100}>
                 <Tooltip>
                   <TooltipTrigger>
-                    <img className="h-40 w-40" src={logo.path} alt={logo.alt} />
+                    <img className="h-28 w-28" src={logo.path} alt={logo.alt} />
                   </TooltipTrigger>
                   <TooltipContent sideOffset={-4}>
                     <p>{logo.alt}</p>

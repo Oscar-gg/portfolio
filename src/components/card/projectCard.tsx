@@ -81,7 +81,7 @@ export const ProjectCard = ({ projectInfo }: { projectInfo: ProjectInfo }) => {
                 <MdExpandLess
                   onClick={() => setSeeMore(false)}
                   className="ml-auto mr-auto text-palette-blue"
-                  size={35}
+                  size={24}
                 />
               </>
             ) : (
@@ -91,7 +91,7 @@ export const ProjectCard = ({ projectInfo }: { projectInfo: ProjectInfo }) => {
                   <MdExpandMore
                     onClick={() => setSeeMore(true)}
                     className="ml-auto mr-auto text-palette-blue"
-                    size={35}
+                    size={24}
                   />
                 )}
               </>
@@ -135,12 +135,12 @@ export const ProjectCard = ({ projectInfo }: { projectInfo: ProjectInfo }) => {
                         Link{links.length > 1 && "s"}
                       </AccordionTrigger>
                       <AccordionContent>
-                        <div className="flex flex-row flex-wrap gap-3">
+                        <div className="flex flex-row flex-wrap gap-x-6 gap-y-3">
                           {links?.map((link) => (
                             <a key={link.path} href={link.path} target="_blank">
-                              <div className="flex flex-row items-center justify-start gap-x-3">
-                                <FaExternalLinkAlt size={25} />{" "}
-                                <p className="items-center text-lg">
+                              <div className="flex flex-row items-center justify-start gap-x-2">
+                                <FaExternalLinkAlt className="shrink-0" size={16} />{" "}
+                                <p className="items-center text-base">
                                   {link.description}
                                 </p>
                               </div>
@@ -154,9 +154,9 @@ export const ProjectCard = ({ projectInfo }: { projectInfo: ProjectInfo }) => {
                 {images.length > 1 && (
                   <Dialog>
                     <DialogTrigger>
-                      <div className="mt-5 flex flex-row items-center justify-start gap-x-3">
-                        <FaImage size={30} />{" "}
-                        <p className="items-center text-lg">Project Images</p>
+                      <div className="mt-5 flex flex-row items-center justify-start gap-x-2">
+                        <FaImage className="shrink-0" size={18} />{" "}
+                        <p className="items-center text-base">Project Images</p>
                       </div>
                     </DialogTrigger>
                     <DialogContent>
